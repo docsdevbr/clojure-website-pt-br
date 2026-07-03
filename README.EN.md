@@ -55,7 +55,7 @@ The original work was translated from English into Brazilian Portuguese.
 
 [license]: LICENSES/EPL-1.0.txt
 
-[page]: https://pt.docs.dev.br/tech/c/clojure/
+[page]: https://pt.docs.dev.br/tech/c/clojure/index.html
 
 [readme-en]: README.EN.md
 
